@@ -1,0 +1,10 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/lanto/OneDrive - Instituto Tecnologico y de Estudios Superiores de Monterrey/Documents/Manim_Projects/test/media/videos/3dscene/480p15/partial_movie_files/PyramidSceneP2/3095047478_2405566071_1959617239.mp4'
+file 'file:C:/Users/lanto/OneDrive - Instituto Tecnologico y de Estudios Superiores de Monterrey/Documents/Manim_Projects/test/media/videos/3dscene/480p15/partial_movie_files/PyramidSceneP2/1965006899_3327430603_3949827480.mp4'
+file 'file:C:/Users/lanto/OneDrive - Instituto Tecnologico y de Estudios Superiores de Monterrey/Documents/Manim_Projects/test/media/videos/3dscene/480p15/partial_movie_files/PyramidSceneP2/4293574612_461263344_3949827480.mp4'
+file 'file:C:/Users/lanto/OneDrive - Instituto Tecnologico y de Estudios Superiores de Monterrey/Documents/Manim_Projects/test/media/videos/3dscene/480p15/partial_movie_files/PyramidSceneP2/2642850730_1897040235_3415535025.mp4'
+file 'file:C:/Users/lanto/OneDrive - Instituto Tecnologico y de Estudios Superiores de Monterrey/Documents/Manim_Projects/test/media/videos/3dscene/480p15/partial_movie_files/PyramidSceneP2/1629767501_153111762_3333065629.mp4'
+file 'file:C:/Users/lanto/OneDrive - Instituto Tecnologico y de Estudios Superiores de Monterrey/Documents/Manim_Projects/test/media/videos/3dscene/480p15/partial_movie_files/PyramidSceneP2/437929363_784224567_754281120.mp4'
+file 'file:C:/Users/lanto/OneDrive - Instituto Tecnologico y de Estudios Superiores de Monterrey/Documents/Manim_Projects/test/media/videos/3dscene/480p15/partial_movie_files/PyramidSceneP2/4110400283_452474521_327279209.mp4'
+file 'file:C:/Users/lanto/OneDrive - Instituto Tecnologico y de Estudios Superiores de Monterrey/Documents/Manim_Projects/test/media/videos/3dscene/480p15/partial_movie_files/PyramidSceneP2/1750390688_2850721421_2817818719.mp4'
+file 'file:C:/Users/lanto/OneDrive - Instituto Tecnologico y de Estudios Superiores de Monterrey/Documents/Manim_Projects/test/media/videos/3dscene/480p15/partial_movie_files/PyramidSceneP2/730001432_3438219438_402407605.mp4'

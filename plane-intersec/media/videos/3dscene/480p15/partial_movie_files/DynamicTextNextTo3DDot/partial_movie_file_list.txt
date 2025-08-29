@@ -1,0 +1,5 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/lanto/OneDrive - Instituto Tecnologico y de Estudios Superiores de Monterrey/Documents/Manim_Projects/test/media/videos/3dscene/480p15/partial_movie_files/DynamicTextNextTo3DDot/2550307886_1274835664_4282216594.mp4'
+file 'file:C:/Users/lanto/OneDrive - Instituto Tecnologico y de Estudios Superiores de Monterrey/Documents/Manim_Projects/test/media/videos/3dscene/480p15/partial_movie_files/DynamicTextNextTo3DDot/1673964699_1891732621_2968089880.mp4'
+file 'file:C:/Users/lanto/OneDrive - Instituto Tecnologico y de Estudios Superiores de Monterrey/Documents/Manim_Projects/test/media/videos/3dscene/480p15/partial_movie_files/DynamicTextNextTo3DDot/3653398657_3207442680_2467496695.mp4'
+file 'file:C:/Users/lanto/OneDrive - Instituto Tecnologico y de Estudios Superiores de Monterrey/Documents/Manim_Projects/test/media/videos/3dscene/480p15/partial_movie_files/DynamicTextNextTo3DDot/1881900761_3099327917_3618438539.mp4'

@@ -1,0 +1,4 @@
+# This file is used internally by FFMPEG.
+file 'file:C:/Users/lanto/OneDrive - Instituto Tecnologico y de Estudios Superiores de Monterrey/Documents/Manim_Projects/test/media/videos/3dscene/480p15/partial_movie_files/LineInterpolation3DScene/2550307886_2273040205_3007205670.mp4'
+file 'file:C:/Users/lanto/OneDrive - Instituto Tecnologico y de Estudios Superiores de Monterrey/Documents/Manim_Projects/test/media/videos/3dscene/480p15/partial_movie_files/LineInterpolation3DScene/2662538551_1314191299_3551161123.mp4'
+file 'file:C:/Users/lanto/OneDrive - Instituto Tecnologico y de Estudios Superiores de Monterrey/Documents/Manim_Projects/test/media/videos/3dscene/480p15/partial_movie_files/LineInterpolation3DScene/1971547632_2304249630_2095529627.mp4'
